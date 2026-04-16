@@ -2,6 +2,18 @@
 title: Example report
 ---
 
+<style>
+    h2 {
+        color: navy;
+    }
+    h3 {
+        font-style: italic;
+    }
+    .country{
+        text-decoration: underline;
+    }
+</style>
+
 # A brief history of space exploration
 
 This report is a brief overview of the history and current state of rocket launches and space exploration.
@@ -12,12 +24,12 @@ The history of rocket launches dates back to ancient China, where gunpowder-fill
 
 Fast-forward to the 20th century during the Cold War era, the United States and the Soviet Union embarked on a space race, a competition to innovate and explore beyond Earth.
 
-This led to the launch of the first artificial satellite, Sputnik 1, and the crewed moon landing by Apollo 11. As technology advanced, rocket launches became synonymous with space exploration and satellite deployment.
+This led to the launch of the first artificial satellite, <span style="background: linear-gradient(transparent, yellow)">Sputnik 1</span>, and the crewed moon landing by Apollo 11. As technology advanced, rocket launches became synonymous with space exploration and satellite deployment.
 
 ## The Space Shuttle era
 
 ```js
-import {timeline} from "./components/timeline.js";
+import { timeline } from "./components/timeline.js";
 ```
 
 ```js
@@ -25,12 +37,12 @@ const events = FileAttachment("./data/events.json").json();
 ```
 
 ```js
-timeline(events, {height: 300})
+timeline(events, { height: 300 });
 ```
 
 ### Sputnik 1 (1957)
 
-This was the first artificial satellite. Launched by the Soviet Union, it marked the beginning of the space age.
+This was the first artificial satellite. Launched by the <span class="country">Soviet Union</span>, it marked the beginning of the space age.
 
 ### Apollo 11 (1969)
 

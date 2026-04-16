@@ -57,3 +57,17 @@ display(
   </div>`,
 );
 ```
+
+```js
+const gapminder = await FileAttachment("./data/gapminder.zip").zip();
+display(gapminder.filenames);
+```
+
+```js
+const continents = await gapminder.file("gapminder/continents.csv").csv();
+display(Inputs.table(continents));
+```
+
+```js
+display(continents.map((d) => d.Entity));
+```
